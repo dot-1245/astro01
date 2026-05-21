@@ -1,21 +1,19 @@
-# build output
-dist/
-# generated types
-.astro/
-
-# dependencies
+# 依存ライブラリ
 node_modules/
 
-# logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+# ビルド成果物とキャッシュ
+dist/
+.astro/
 
-
-# environment variables
+# 機密情報や環境変数
 .env
-.env.production
+.env.*
+.secret
+.secret.*
+*.pem
+*.key
 
-# macOS-specific files
+# エディタのゴミやログ
 .DS_Store
+*.log
+
